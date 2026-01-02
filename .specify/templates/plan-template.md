@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+1. **Spec-Driven Development**: Verify that an approved specification exists in `/specs/[feature-name]/spec.md` before any implementation begins.
+2. **CLI-First Interface**: Ensure all functionality will be accessible through command-line interface with proper stdin/stdout/stderr handling.
+3. **Test-First (NON-NEGOTIABLE)**: Confirm that test-driven development approach will be followed with tests written before implementation.
+4. **In-Memory Storage Only**: Validate that no external storage (files, databases) will be implemented, only in-memory storage.
+5. **Minimalist Functionality**: Verify that implementation will include only the required 5 core functions (Add, View, Update, Delete, Mark Complete/Incomplete).
+6. **Deterministic Behavior**: Ensure all edge cases and error conditions will be handled with predictable, consistent behavior.
 
 ## Project Structure
 

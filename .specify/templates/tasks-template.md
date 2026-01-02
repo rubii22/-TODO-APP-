@@ -62,12 +62,12 @@ description: "Task list template for feature implementation"
 
 Examples of foundational tasks (adjust based on your project):
 
-- [ ] T004 Setup database schema and migrations framework
-- [ ] T005 [P] Implement authentication/authorization framework
-- [ ] T006 [P] Setup API routing and middleware structure
-- [ ] T007 Create base models/entities that all stories depend on
-- [ ] T008 Configure error handling and logging infrastructure
-- [ ] T009 Setup environment configuration management
+- [ ] T004 Verify spec-driven development compliance - ensure approved specification exists
+- [ ] T005 [P] Initialize Python 3.13+ project with uv dependency management
+- [ ] T006 [P] Setup CLI interface framework with proper stdin/stdout/stderr handling
+- [ ] T007 Create in-memory data storage infrastructure (no external persistence)
+- [ ] T008 Configure error handling and deterministic behavior infrastructure
+- [ ] T009 Setup testing framework to support test-first development approach
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 
@@ -156,6 +156,11 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX [P] Additional unit tests (if requested) in tests/unit/
 - [ ] TXXX Security hardening
 - [ ] TXXX Run quickstart.md validation
+- [ ] TXXX Verify constitution compliance: spec-driven development adherence
+- [ ] TXXX Verify constitution compliance: CLI-first interface functionality
+- [ ] TXXX Verify constitution compliance: in-memory storage only (no external persistence)
+- [ ] TXXX Verify constitution compliance: minimalist functionality (only 5 core functions)
+- [ ] TXXX Verify constitution compliance: deterministic behavior with error handling
 
 ---
 

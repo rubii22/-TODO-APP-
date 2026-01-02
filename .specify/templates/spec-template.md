@@ -84,16 +84,19 @@
 
 ### Functional Requirements
 
-- **FR-001**: System MUST [specific capability, e.g., "allow users to create accounts"]
-- **FR-002**: System MUST [specific capability, e.g., "validate email addresses"]  
-- **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
-- **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
-- **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-001**: System MUST follow spec-driven development - specification must exist and be approved before any code implementation
+- **FR-002**: System MUST provide CLI-first interface with proper stdin/stdout/stderr handling
+- **FR-003**: System MUST store all data in-memory only with no external persistence (no files, databases)
+- **FR-004**: System MUST implement only the 5 core CRUD functions: Add, View, Update, Delete, Mark Complete/Incomplete
+- **FR-005**: System MUST exhibit deterministic behavior with clear error messages for invalid input
+- **FR-006**: System MUST be testable through CLI behavior following test-first principles
 
-*Example of marking unclear requirements:*
+### Technology Stack Requirements
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **TS-001**: System MUST use Python 3.13+ as the primary language
+- **TS-002**: System MUST use uv (Astral Python package & environment manager) for dependency management
+- **TS-003**: System MUST run using uv-managed Python environment
+- **TS-004**: Dependencies MUST be added using uv add command only
 
 ### Key Entities *(include if feature involves data)*
 
